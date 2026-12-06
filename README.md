@@ -8,6 +8,7 @@ mod kurmaz. Telefon, TV, eşleştirme kodu veya aynı Wi-Fi'de ikinci bir cihaz 
 yakalama, OCR, çeviri, altyazı katmanı ve dublaj tamamen kendi bilgisayarında çalışır.
 
 > PlayStation ve Xbox için geliştirilen mobil sürüm ayrı depoda: [Turkbox-for-PS-XBOX](https://github.com/posmakinesi/Turkbox-for-PS-XBOX).
+-**itch.io sayfası:** https://yarrockgames.itch.io/turkbox
 
 ## Neden Türkbox?
 
